@@ -49,7 +49,6 @@ const App = () => {
               editNote={editNote}
               setEditNote={setEditNote}
               deleteMsg={deleteMsg}
-              setDeleteMsg={setDeleteMsg}
             />
           </div>
           <div className="image-right">
