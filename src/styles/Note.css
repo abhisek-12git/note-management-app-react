@@ -1,0 +1,42 @@
+.note-content {
+  padding-top: 10px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.note-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.note-description {
+  font-size: 16px;
+  color: #34495e;
+  line-height: 1.7;
+  word-break: break-word;
+  max-height: 150px;
+  overflow-y: auto;
+  padding-right: 10px;
+  flex: 1;
+}
+
+.note-description::-webkit-scrollbar {
+  width: 6px;
+}
+
+.note-description::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.note-description::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+  border-radius: 3px;
+}
