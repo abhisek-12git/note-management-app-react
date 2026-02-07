@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import '../styles/AddNote.css'
 
-const AddNote = ({ note, setNote, editNote, setEditNote, deleteMsg, setDeleteMsg }) => {
+const AddNote = ({ note, setNote, editNote, setEditNote, deleteMsg }) => {
   const [data, setData] = useState({
     title: "",
     description: ""
@@ -26,14 +26,6 @@ const AddNote = ({ note, setNote, editNote, setEditNote, deleteMsg, setDeleteMsg
     }, 1500)
     return () => clearTimeout(timer)
   }, [error, success])
-
-  useEffect(() => {
-    if (!deleteMsg) return
-    const timer = setTimeout(() => {
-      setDeleteMsg("")
-    }, 1500)
-    return () => clearTimeout(timer)
-  }, [deleteMsg])
 
   function handleChange(e) {
     setData({
